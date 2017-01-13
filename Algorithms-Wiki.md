@@ -1,5 +1,3 @@
-Welcome to the Algorithms wiki!
-
 This will contain various algorithms implementation using python.
 
 # Sorting Algorithms
